@@ -1,4 +1,4 @@
-# 🍽️ Chef'sEye – AI-Based Food Recommendation System
+# 🍽️ ChefsEye – AI-Based Food Recommendation System
 
 [![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-2.3-black?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
