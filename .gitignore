@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.egg-info/
+*.egg
+
+# Virtual environment
+venv/
+.env
+
+# Data & cache
+dataset/
+feature_cache/
+
+# Model files 
+*.h5
+
+
+
+# Uploads / user-generated content
+uploads/
+
+# Logs
+*.log
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# Frontend build / node modules (if using npm or yarn)
+frontend/node_modules/
+frontend/dist/
+frontend/build/
