@@ -1,4 +1,4 @@
-# 🍽️ Chef'sEye – AI-Based Food Recommendation System
+# 🍽️ ChefsEye – AI-Based Food Recommendation System
 
 [![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-2.3-black?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
@@ -9,8 +9,7 @@
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://reactjs.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Chef'sEye is an **AI-powered food recommendation system** that uses **computer vision** and **transfer learning** to identify dishes from uploaded images and suggest similar meals.  
-It combines deep learning (TensorFlow/Keras) with a Flask backend and a simple frontend for seamless interaction.
+Chef'sEye is an **AI-powered food recommendation system** that uses **computer vision** and **transfer learning** to identify dishes from uploaded images and suggest similar meals. It combines deep learning (TensorFlow/Keras) with a Flask backend and a simple frontend for seamless interaction.
 
 ---
 
