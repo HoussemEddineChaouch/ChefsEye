@@ -1,18 +1,26 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
-import HomePage from "./Home";
-import ModelInfo from "./ModelInfo";
 import "./App.css";
-import Navbar from "./Navbar";
+import HeroSection from "./HeroSection";
+import Footer from "./Footer";
+import About from "./About";
+import Presentation from "./Presentation";
+import Hero from "./Hero";
+import GithubCard from "./GithubCard";
 
 function App() {
   return (
-    <div className="App">
-      <Navbar />
-      <Routes>
-        <Route path="/" index element={<HomePage />} />
-        <Route path="/model" element={<ModelInfo />} />
-      </Routes>
+    <div className="App relative min-h-screen flex flex-col">
+      <div className="flex-grow">
+        <Hero />
+        <Routes>
+          <Route index element={<HeroSection />} />
+          <Route path="/github" element={<GithubCard />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/presentation" element={<Presentation />} />
+        </Routes>
+      </div>
+      <Footer />
     </div>
   );
 }
