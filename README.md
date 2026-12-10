@@ -1,15 +1,16 @@
-# ChefsEye – AI-Based Food Recommendation System
+<h1 align="center">Chef'sEye – AI-Based Food Recommendation System</h1>
 
-[![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![Flask](https://img.shields.io/badge/Flask-2.3-black?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-2-orange?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
-[![Keras](https://img.shields.io/badge/Keras-2.13-red?logo=keras&logoColor=white)](https://keras.io/)
-[![NumPy](https://img.shields.io/badge/NumPy-1.25-013243?logo=numpy&logoColor=white)](https://numpy.org/)
-[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-2.2-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
-[![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://reactjs.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+<p align="center">   <img src="frontend/src/assets/Chef%E2%80%99sEye%20Orbital%20Cloche%20Logo.png" alt="Chef'sEye Logo" width="300" /> </p>
 
-Chef'sEye is an **AI-powered food recommendation system** that uses **computer vision** and **transfer learning** to identify dishes from uploaded images and suggest similar meals. It combines deep learning (TensorFlow/Keras) with a Flask backend and a simple frontend for seamless interaction.
+<p align="center">   <img src="https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white" alt="Python" />   <img src="https://img.shields.io/badge/Flask-2.3-black?logo=flask&logoColor=white" alt="Flask" />   <img src="https://img.shields.io/badge/TensorFlow-2-orange?logo=tensorflow&logoColor=white" alt="TensorFlow" />   <img src="https://img.shields.io/badge/Keras-2.13-red?logo=keras&logoColor=white" alt="Keras" />   <img src="https://img.shields.io/badge/NumPy-1.25-013243?logo=numpy&logoColor=white" alt="NumPy" />   <img src="https://img.shields.io/badge/Scikit--learn-2.2-F7931E?logo=scikit--learn&logoColor=white" alt="Scikit-learn" />   <img src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black" alt="React" />   <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License" /> </p>
+
+<p align="center">
+  <strong>AI-powered food recognition and personalized meal discovery.</strong>
+</p>
+
+<p align="center">
+  Chef'sEye is an <strong>AI-powered food recommendation system</strong> that uses <strong>computer vision</strong> and <strong>transfer learning</strong> to identify dishes from uploaded images and suggest similar meals. It combines deep learning (TensorFlow/Keras) with a Flask backend and a simple frontend for seamless interaction.
+</p>
 
 ---
 
